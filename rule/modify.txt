@@ -1,5 +1,5 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - modify.txt
-# Update time: 2026-12-07 02:19:28
+# Update time: 2026-12-07 08:43:39
 # Expires: 1 hour
 # Repo URL: https://github.com/zimoadmin/adgrule
 # 免责声明，维护不易，有问题联系，Q2114408211
@@ -69539,6 +69539,7 @@ browsershots.org#@#.advert_area
 ||metatrckpixel.com^$popup
 ||mghkpg.com^$popup
 ||mgid.com^$popup
+||mgw5jk0m.xyz^$popup
 ||mhiiopll.net^$popup
 ||millustry.top^$popup
 ||mimosaavior.top^$popup
@@ -72129,6 +72130,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||draftkings.bbgi.com^$subdocument
 ||drive.com.au/ads/
 ||duplichecker.com/csds/
+||earnvidjavgg.xyz/ad?type=
 ||easymp3mix.com/js/re-ads-zone.js
 ||easytechguides.com/b/
 ||ebay.com/scl/js/ScandalLoader.js
@@ -72979,6 +72981,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||faptor.com/api/
 ||faptor.com/bump/
 ||fastfuckgames.com/aff.htm
+||fcjav.com/jav-popup.
 ||fennyboy.com/js/dabt.js
 ||fennyboy.com/negco-
 ||fetishshrine.com/js/customscript.js
@@ -73094,6 +73097,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||javideo.net/js/popup
 ||javlibrary.com/js/bnr_
 ||javmost.com/src/jpm.js
+||javplayer.org/jav-popup.
 ||javpornclub.com/images/banners/takefile72890.gif
 ||javslon.com/clacunder.js
 ||javynow.com/images/caribian.jpg
@@ -73218,6 +73222,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||pregchan.com/.static/pages/dlsite.html
 ||projectjav.com/scripts/projectjav_newpu.js
 ||ps0z.com/300x250b
+||pubjav.com/jav-popup.
 ||punishworld.com/prerolls/
 ||puporn.com/xahnqhalt/
 ||pussycatxx.com/tab49fb22988.js
@@ -82960,6 +82965,7 @@ todaygirls.co.uk##.addspace
 pornx.to##.ads-above-single-player
 video.laxd.com##.ads-container
 kawai-jav.com##.ads-here-right
+pubjav.com##.ads-player-300
 cumlouder.com##.ads__block
 porn87.com##.ads_desktop
 sextvx.com##.ads_onpause_container
@@ -83409,6 +83415,7 @@ javgg.co,javgg.net##.module > div[style="text-align: center;"]
 txxx.com##.mpululuoopp
 tikpornk.com##.mr-1
 xnxxvideos.rest##.mult
+fcjav.com,javplayer.org,pubjav.com##.mvic-ads
 javfor.tv,javhub.net##.my-2.container
 4kporn.xxx,crazyporn.xxx##.myadswarning
 gamcore.com##.native
@@ -83470,9 +83477,10 @@ camvideos.tv,jizzoncam.com##.place
 3movs.com##.player + .aside
 alotporn.com##.player + center
 xhamster.com##.player-add-overlay
-javct.net##.player-ads-col
+javct.net,javplayer.org##.player-ads-col
 katestube.com##.player-aside
 vivud.com##.player-aside-banners
+javplayer.org##.player-banner
 sexu.site##.player-block__line
 ok.xxx,pornhat.com,xxxonxxx.com##.player-bn
 theyarehuge.com##.player-cams-button
@@ -110846,8 +110854,6 @@ haaretz.com##.advert
 avoiderrors.com##+js(nostif, css_class.show)
 avoiderrors.com##.ai-viewport-1.code-block-3.code-block
 avoiderrors.com##[href^="https://www.avoiderrors.com/robinhood"]
-slate.com##+js(nostif, getComputedStyle)
-slate.com##.ad--exco
 slate.com##+js(aeld, , /adbl/i)
 slate.com##+js(nostif, /adbl/i)
 slate.com##.slate-ad
