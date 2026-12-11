@@ -1,5 +1,5 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - hosts.txt
-# Update time: 2026-12-11 10:03:19
+# Update time: 2026-12-12 02:43:26
 # Expires: 1 hour
 # Repo URL: https://github.com/zimoadmin/adgrule
 # 免责声明，维护不易，有问题联系，Q2114408211
@@ -1848,9 +1848,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 bighow.net
 0.0.0.0 bioware.fr
 0.0.0.0 biserka.xyz
-0.0.0.0 bitcoin-upappl.com
-0.0.0.0 bitcoinexchangemonero.com
-0.0.0.0 bitcoinplus.com
 0.0.0.0 bitsoin.fr
 0.0.0.0 biucosmetics.fr
 0.0.0.0 bizlawpoint.com
@@ -2020,9 +2017,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 codelogic.fr
 0.0.0.0 codeotel.com
 0.0.0.0 coderexception.com
-0.0.0.0 coin-hive.com
-0.0.0.0 coinhive.com
-0.0.0.0 coinimp.com
 0.0.0.0 coldcertainchannel.com
 0.0.0.0 coldpacific.com
 0.0.0.0 colisismo.fr
@@ -2761,7 +2755,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 minefieald.fr
 0.0.0.0 minence.fr
 0.0.0.0 minencraft.fr
-0.0.0.0 miner.pr0gramm.com
 0.0.0.0 mipay.fr
 0.0.0.0 mipsa.ciae.ac.cn
 0.0.0.0 mirillis.fr
@@ -3520,18 +3513,6 @@ ff02::3 ip6-allhosts
 0.0.0.0 wpad
 0.0.0.0 wpcgt.comfortykive.xyz
 0.0.0.0 wrontonshatbona.pro
-0.0.0.0 ws05.crypto-loot.com
-0.0.0.0 ws06.crypto-loot.com
-0.0.0.0 ws07.crypto-loot.com
-0.0.0.0 ws08.crypto-loot.com
-0.0.0.0 ws09.crypto-loot.com
-0.0.0.0 ws23.crypto-loot.com
-0.0.0.0 ws24.crypto-loot.com
-0.0.0.0 ws25.crypto-loot.com
-0.0.0.0 ws42.crypto-loot.com
-0.0.0.0 ws48.crypto-loot.com
-0.0.0.0 ws49.crypto-loot.com
-0.0.0.0 ws50.crypto-loot.com
 0.0.0.0 wwnc.xyz
 0.0.0.0 www.316ee.com
 0.0.0.0 www.7zip.fr
@@ -13258,6 +13239,25 @@ ff02::3 ip6-allhosts
 0.0.0.0 zyrtec.1.p2l.info
 0.0.0.0 zyrtec.3.p2l.info
 0.0.0.0 zyrtec.4.p2l.info
+0.0.0.0 bitcoin-upappl.com
+0.0.0.0 bitcoinexchangemonero.com
+0.0.0.0 bitcoinplus.com
+0.0.0.0 coin-hive.com
+0.0.0.0 coinhive.com
+0.0.0.0 coinimp.com
+0.0.0.0 miner.pr0gramm.com
+0.0.0.0 ws05.crypto-loot.com
+0.0.0.0 ws06.crypto-loot.com
+0.0.0.0 ws07.crypto-loot.com
+0.0.0.0 ws08.crypto-loot.com
+0.0.0.0 ws09.crypto-loot.com
+0.0.0.0 ws23.crypto-loot.com
+0.0.0.0 ws24.crypto-loot.com
+0.0.0.0 ws25.crypto-loot.com
+0.0.0.0 ws42.crypto-loot.com
+0.0.0.0 ws48.crypto-loot.com
+0.0.0.0 ws49.crypto-loot.com
+0.0.0.0 ws50.crypto-loot.com
 0.0.0.0 a.ads2.msads.net
 0.0.0.0 adnexus.net
 0.0.0.0 aidps.atdmt.com
