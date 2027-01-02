@@ -1,5 +1,5 @@
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - hosts.txt
-# Update time: 2027-01-02 15:16:44
+# Update time: 2027-01-02 22:52:46
 # Expires: 1 hour
 # Repo URL: https://github.com/zimoadmin/adgrule
 # 免责声明，维护不易，有问题联系，Q2114408211
@@ -1759,6 +1759,7 @@ ff02::3 ip6-allhosts
 0.0.0.0 arrayshift.com
 0.0.0.0 arteradio.fr
 0.0.0.0 artissanat.fr
+0.0.0.0 arvix.org
 0.0.0.0 asd.is
 0.0.0.0 asemblee-nationale.fr
 0.0.0.0 asentia.fr
